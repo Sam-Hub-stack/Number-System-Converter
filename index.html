@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-container">
+        <h1>Number Base Converter</h1>
+        <p>Enter a number in any field to automatically convert it to the other bases.</p>
+        
+        <div class="input-group">
+            <label for="decimal">Decimal (Base 10):</label>
+            <input type="text" id="decimal" data-base="10" oninput="convertNumber(this)">
+        </div>
+        
+        <div class="input-group">
+            <label for="binary">Binary (Base 2):</label>
+            <input type="text" id="binary" data-base="2" oninput="convertNumber(this)">
+        </div>
+
+        <div class="input-group">
+            <label for="octal">Octal (Base 8):</label>
+            <input type="text" id="octal" data-base="8" oninput="convertNumber(this)">
+        </div>
+
+        <div class="input-group">
+            <label for="hexadecimal">Hexadecimal (Base 16):</label>
+            <input type="text" id="hexadecimal" data-base="16" oninput="convertNumber(this)">
+        </div>
+        
+        <div id="error-message" class="error-message"></div>
+
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
